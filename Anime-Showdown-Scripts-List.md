@@ -18,4 +18,4 @@ Forget endless training and repetitive quests. ❌ These scripts are the key to 
 
 **If you want more working scripts, see our new** [Anime Showdown Scripts](https://clashiverse.com/roblox-anime-showdown-game-scripts-from-pastebin/) page.
 
-**Get out there and dominate the Anime Showdown arena together!**
+**Get out there and dominate the Anime Showdown arena!**
